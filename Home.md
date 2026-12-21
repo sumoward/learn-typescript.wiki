@@ -24,11 +24,11 @@ Run it: `npm ci && npm run build && node dist/cli.js examples/valid-manifest.jso
 
 ## Pages
 
-- [Setup and Build](Setup-and-Build.md) — run the CLI and checks
-- [Topics and Structure](Topics-and-Structure.md) — where to find each TypeScript topic
-- [Learning Notes](Learning-Notes.md) — what to look for as you read the code
-- [AI Lessons Learned](AI-Lessons-Learned.md) — what the AI missed
-- [Ideas](Ideas.md) — possible extensions
-- [Build Log](Build-Log.md) — the original sample build
+- [Setup and Build](Setup-and-Build) — run the CLI and checks
+- [Topics and Structure](Topics-and-Structure) — where to find each TypeScript topic
+- [Learning Notes](Learning-Notes) — what to look for as you read the code
+- [AI Lessons Learned](AI-Lessons-Learned) — what the AI missed
+- [Ideas](Ideas) — possible extensions
+- [Build Log](Build-Log) — the original sample build
 
 These pages live in `wiki/` so they can be reviewed together with the code.

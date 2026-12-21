@@ -15,4 +15,4 @@ use `npm run build`. The build puts the runnable entry point at
 as application code. There is no separate lint command.
 
 For an editor schema, run `node dist/cli.js --schema > manifest.schema.json`.
-See the [README](../README.md#run-it) for stdin, JSON reports and exit codes.
+See the [README](https://github.com/sumoward/learn-typescript/blob/master/README.md#run-it) for stdin, JSON reports and exit codes.

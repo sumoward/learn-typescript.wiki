@@ -14,4 +14,4 @@
   the CLI imports `./manifest.js` in TypeScript so Node can resolve it
   after compilation.
 
-Try the [compile-time exercises](../lessons/02-narrow-by-kind.md) next.
+Try the [compile-time exercises](https://github.com/sumoward/learn-typescript/blob/master/lessons/02-narrow-by-kind.md) next.
